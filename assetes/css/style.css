@@ -1,0 +1,26 @@
+
+
+
+
+.all{
+    height: 250px;
+    border: 1px solid #eee;
+    border-radius: 2px ;
+   
+
+}
+
+.pink{
+    background-color: rgb(215, 38, 68);
+}
+
+.yellow{
+    background-color: rgb(252, 252, 40);
+}
+
+.violet{
+    background-color: violet;
+}
+.green{
+    background-color: green;
+}
